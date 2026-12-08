@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+        integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+
+    <title>Student task product listing website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="header">
+        <div class="container header-content">
+            <div class="left-header">
+                <div class="content">
+                    <i class="bi bi-cart-fill icon1"></i>
+                    <h1>Product <span>Store</span></h1>
+                </div>
+                <p>Find your favourite products</p>
+
+            </div>
+            <div class="right-header">
+                <i class="bi bi-cart-fill icon2"></i>
+            </div>
+        </div>
+
+    </header>
+
+    <!-- Main -->
+
+    <main>
+        <section class="container">
+            <div class="search-box">
+                <i class="bi bi-search search-icon"></i>
+                <input type="text" class="search-button" placeholder="Search Products......">
+            </div>
+        </section>
+
+        <section class=" button-section">
+            <div class="left-container">
+                <button data-category="all" class="all-button">All</button>
+                <button data-category="Electronics" class="button-category">Electronics</button>
+                <button data-category="Clothing" class="button-category">Clothing</button>
+                <button data-category="Shoes" class="button-category">Shoes</button>
+            </div>
+            <div class="right-container">
+                <button data-sort="low">Low -> High</button>
+                <button data-sort="high">High -> Low</button>
+            </div>
+
+        </section>
+
+        <!-- Product container -->
+
+        <section class="container">
+            <div id="productContainer"></div>
+        </section>
+
+
+
+    </main>
+
+    <!-- Cart  -->
+    <div class="cart-sidebar" id="Cartsidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+
+
+            <button id="closeCart">
+            <i class="bi bi-x-lg"></i>
+            </button>
+
+        </div>
+        <div class="cart-items" id="cartItems">
+
+        </div>
+        <div class="cart-footer">
+            <h3>Total rupees is <span id="cartTotal">0</span></h3>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
